@@ -1,0 +1,7 @@
+PROJECT LINKS - Group XX
+========================
+
+Google Colab notebook : 
+GitHub repository     : 
+Dataset (UCI)         : https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
+Original data source  : https://www.cdc.gov/brfss/annual_data/annual_2015.html

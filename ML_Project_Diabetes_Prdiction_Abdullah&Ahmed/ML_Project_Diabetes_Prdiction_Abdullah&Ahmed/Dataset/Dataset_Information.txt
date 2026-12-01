@@ -1,0 +1,51 @@
+DATASET INFORMATION
+===================
+
+Name        : CDC Diabetes Health Indicators
+Source      : UCI Machine Learning Repository (dataset id = 891)
+Origin      : CDC Behavioral Risk Factor Surveillance System (BRFSS) 2015,
+              an annual telephone health survey of US residents
+Access      : Loaded directly in the notebook with
+              ucimlrepo.fetch_ucirepo(id=891)  (no manual download needed)
+              https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
+
+SIZE
+----
+Rows (raw)             : 253,680
+Rows (after dedup)     : 229,474  (24,206 exact duplicates removed)
+Input features         : 21 (+ 3 engineered features = 24 used for modelling)
+Missing values         : none
+Feature types          : 14 binary, 4 ordinal, 3 numeric (all stored as integers)
+
+TARGET
+------
+Diabetes_binary : 0 = no diabetes
+                  1 = prediabetes or diabetes
+Class balance   : 13.9% positive in raw data (6.2 : 1)
+                  15.3% positive after removing duplicates (5.5 : 1)
+
+FEATURES
+--------
+Health conditions : HighBP, HighChol, Stroke, HeartDiseaseorAttack, DiffWalk
+Body / health     : BMI, GenHlth (1 = excellent ... 5 = poor),
+                    MentHlth, PhysHlth (bad days in the last 30)
+Lifestyle         : Smoker, PhysActivity, Fruits, Veggies, HvyAlcoholConsump
+Healthcare access : CholCheck, AnyHealthcare, NoDocbcCost
+Demographics      : Sex (0 = female, 1 = male),
+                    Age (13 brackets, 1 = 18-24 ... 13 = 80+),
+                    Education (1-6), Income (1-8)
+
+ENGINEERED FEATURES (created in the notebook)
+---------------------------------------------
+CardioRiskCount    = HighBP + HighChol + Stroke + HeartDiseaseorAttack
+PoorHealthDays     = MentHlth + PhysHlth
+UnhealthyLifestyle = Smoker + HvyAlcoholConsump + (1-PhysActivity)
+                     + (1-Fruits) + (1-Veggies)
+
+NOTES
+-----
+- Data is self-reported survey data (no blood tests), so it has recall bias
+  and no clinical measurements such as blood glucose.
+- Data is from 2015 and covers the US population only; results may not
+  generalise to other countries or years.
+- The dataset is public and anonymised.
