@@ -5,3 +5,4 @@ Google Colab notebook :
 GitHub repository     : 
 Dataset (UCI)         : https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
 Original data source  : https://www.cdc.gov/brfss/annual_data/annual_2015.html
+video link: https://drive.google.com/file/d/1I46v5JywOAgBrSXyoZ7p3VaYf0iVhhhz/view?usp=drive_link
